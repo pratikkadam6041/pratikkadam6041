@@ -1,8 +1,5 @@
 ![Pratik Kadam — building practical technology for real-world problems](assets/profile-banner-animated.gif)
 
-<p align="center">
-  <img alt="Building with purpose · Exploring AI and IoT · Creating full-stack experiences" src="https://readme-typing-svg.demolab.com?font=Fira%20Code&weight=600&size=21&duration=3000&pause=1000&color=E65C70&center=true&vCenter=true&width=850&lines=Building+with+purpose;Exploring+AI+%2B+IoT;Creating+full-stack+experiences" />
-</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/pratik-kadam-b261aa32b/">LinkedIn</a> &nbsp;·&nbsp;
