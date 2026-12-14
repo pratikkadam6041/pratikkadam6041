@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="174" viewBox="0 0 1200 174">
+<title>StudyWise AI</title><style>
+@keyframes drift{to{transform:translateX(55px)}}@keyframes light{to{opacity:.15}}@keyframes rise{to{transform:translateY(-22px)}} 
+@media(prefers-reduced-motion:no-preference){.drift{animation:drift 6s ease-in-out infinite alternate}.pulse{animation:light 1.8s ease-in-out infinite alternate}.rise{animation:rise 4s ease-in-out infinite alternate}}
+</style>
+<defs><linearGradient id="sky"><stop offset=".35" stop-color="#101c39"/><stop offset=".83" stop-color="#3f3976"/></linearGradient></defs>
+<rect width="1200" height="174" fill="url(#sky)"/>
+<circle cx="994" cy="53" r="36" fill="#fef0bd"/>
+<path class="drift" fill="#fff7df" opacity=".6" d="M666 63l130 -6 60 6zm301 -12 110 -6 48 6z"/>
+<circle cx="1010" cy="44" r="35" fill="#3f3976"/><g class="pulse" fill="white"><circle cx="700" cy="10" r="1"/><circle cx="783" cy="39" r="2"/><circle cx="866" cy="68" r="3"/><circle cx="949" cy="97" r="1"/><circle cx="1032" cy="38" r="2"/><circle cx="1115" cy="67" r="3"/><circle cx="718" cy="96" r="1"/><circle cx="801" cy="37" r="2"/><circle cx="884" cy="66" r="3"/><circle cx="967" cy="95" r="1"/><circle cx="1050" cy="36" r="2"/><circle cx="1133" cy="65" r="3"/><circle cx="736" cy="94" r="1"/><circle cx="819" cy="35" r="2"/><circle cx="902" cy="64" r="3"/><circle cx="985" cy="93" r="1"/><circle cx="1068" cy="34" r="2"/><circle cx="1151" cy="63" r="3"/><circle cx="754" cy="92" r="1"/><circle cx="837" cy="33" r="2"/><circle cx="920" cy="62" r="3"/><circle cx="1003" cy="91" r="1"/><circle cx="1086" cy="32" r="2"/><circle cx="1169" cy="61" r="3"/><circle cx="772" cy="90" r="1"/></g><path fill="#101c39" d="M580 154H1200v20H580zM807 144l-32-116h161l32 116h88v11H807Z"/><circle class="pulse" cx="872" cy="87" r="9" fill="#ffda85"/><path d="M1060 99h57v55h-57z" fill="#ee866c"/><path d="M1117 109q35 1 0 32" stroke="#ee866c" stroke-width="8" fill="none"/><path class="rise" d="M1085 89q15-12 0-24t0-22" stroke="white" stroke-width="4" opacity=".55" fill="none"/>
+<text x="45" y="110" font-family="Arial,sans-serif" font-size="75" font-weight="bold" fill="#fffaf3">StudyWise AI</text></svg>
