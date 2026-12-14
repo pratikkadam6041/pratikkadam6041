@@ -1,4 +1,8 @@
-![Pratik Kadam — building practical technology for real-world problems](assets/profile-banner.svg)
+![Pratik Kadam — building practical technology for real-world problems](assets/profile-banner-animated.gif)
+
+<p align="center">
+  <img alt="Building with purpose · Exploring AI and IoT · Creating full-stack experiences" src="https://readme-typing-svg.demolab.com?font=Fira%20Code&weight=600&size=21&duration=3000&pause=1000&color=E65C70&center=true&vCenter=true&width=850&lines=Building+with+purpose;Exploring+AI+%2B+IoT;Creating+full-stack+experiences" />
+</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/pratik-kadam-b261aa32b/">LinkedIn</a> &nbsp;·&nbsp;
@@ -33,6 +37,10 @@ An early-stage document question-answering project exploring retrieval-augmented
 A website and management studio for an insurance and retirement-planning business, with plan management, a savings illustration and YouTube content controls.
 
 `React` · `TypeScript` · `Cloudflare Workers` · `D1`
+
+## Technologies I work with
+
+![Python](https://img.shields.io/badge/Python-152B50?style=flat-square&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-152B50?style=flat-square&logo=javascript&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-152B50?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-152B50?style=flat-square&logo=react&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-152B50?style=flat-square&logo=fastapi&logoColor=white) ![Three.js](https://img.shields.io/badge/Three.js-152B50?style=flat-square&logo=three.js&logoColor=white)
 
 ## What I'm exploring
 
