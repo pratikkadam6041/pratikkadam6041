@@ -1,0 +1,46 @@
+![Pratik Kadam — building practical technology for real-world problems](assets/profile-banner.svg)
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/pratik-kadam-b261aa32b/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://www.youtube.com/@ai_in_agritech">AI in Agritech on YouTube</a> &nbsp;·&nbsp;
+  <a href="https://github.com/pratikkadam6041?tab=repositories">All repositories</a>
+</p>
+
+## Hi, I'm Pratik 👋
+
+I'm a Computer Engineering student at Army Institute of Technology, Pune. I enjoy turning ideas into working interfaces and exploring how AI, connected devices and software can help people make better decisions.
+
+My work spans **precision agriculture**, **industrial safety**, **learning tools** and **client-focused web applications**. I care about making technical ideas usable, visual and easy to understand.
+
+## Selected projects
+
+### 🌱 [KrishiSarth](https://github.com/pratikkadam6041/krishisarth)
+An IoT and AI project for precision irrigation and fertigation. The repository explores sensor data, weather inputs and a dashboard for farm water management.
+
+`Python` · `FastAPI` · `ESP32` · `MQTT` · `PostgreSQL`
+
+### 🏭 [PRAHARI](https://github.com/pratikkadam6041/PRAHARI)
+An industrial safety dashboard with an interactive 3D digital twin, risk visualizations and simulated safety scenarios. Its predictive and vision components are presented as simulations in the project.
+
+`React` · `TypeScript` · `Three.js` · `Tailwind CSS`
+
+### 📚 [StudyWise AI](https://github.com/pratikkadam6041/studywise-ai)
+An early-stage document question-answering project exploring retrieval-augmented generation with local models. The current application adapts an open-source baseline; the repository documents its status and limitations.
+
+`Python` · `Streamlit` · `Ollama` · `LanceDB`
+
+### 💼 [Shinde Financial Services](https://github.com/pratikkadam6041/shinde-financial-services)
+A website and management studio for an insurance and retirement-planning business, with plan management, a savings illustration and YouTube content controls.
+
+`React` · `TypeScript` · `Cloudflare Workers` · `D1`
+
+## What I'm exploring
+
+🌾 **Agriculture & IoT** — connecting field data with useful decisions.  
+🧠 **AI applications** — exploring retrieval, local models and practical interfaces.  
+🛠️ **Product engineering** — building and refining full-stack tools around real needs.
+
+---
+
+<p align="center"><strong>Have an idea in agri-tech, AI or web development?</strong><br/>
+<a href="https://www.linkedin.com/in/pratik-kadam-b261aa32b/">Let's connect on LinkedIn</a>.</p>
