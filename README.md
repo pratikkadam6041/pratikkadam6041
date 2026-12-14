@@ -15,7 +15,7 @@ My work spans **precision agriculture**, **industrial safety**, **learning tools
 ## Selected projects
 
 ### 🌱 [KrishiSarth](https://github.com/pratikkadam6041/krishisarth)
-An IoT and AI project for precision irrigation and fertigation. The repository explores sensor data, weather inputs and a dashboard for farm water management.
+My fork of [Arjun Kalirana's KrishiSarth repository](https://github.com/ArjunKalirana/krishisarth), exploring IoT, AI and precision irrigation through sensor data, weather inputs and a farm water-management dashboard.
 
 `Python` · `FastAPI` · `ESP32` · `MQTT` · `PostgreSQL`
 
