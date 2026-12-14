@@ -1,4 +1,4 @@
-![Pratik Kadam — building practical technology for real-world problems](assets/profile-banner-animated.gif)
+![Pratik Kadam — building practical technology for real-world problems](assets/profile-banner-motion-v2.gif)
 
 
 <p align="center">
