@@ -1,4 +1,4 @@
-![Pratik Kadam — building practical technology for real-world problems](assets/profile-banner-motion-v2.gif)
+![Pratik Kadam · AgriTech, AI and IoT · Pune, India](assets/sahyadri.gif)
 
 
 <p align="center">
